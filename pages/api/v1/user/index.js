@@ -19,7 +19,7 @@ async function getHandler(request, response) {
 
   response.setHeader(
     "Cache-Control",
-    "no-store, no-cache, max-age=0, must-validate",
+    "no-store, no-cache, max-age=0, must-revalidate",
   );
 
   const userFound = await user.findOneById(sessionObject.user_id);
